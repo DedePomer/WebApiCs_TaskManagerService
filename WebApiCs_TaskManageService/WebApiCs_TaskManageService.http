@@ -1,0 +1,6 @@
+@WebApiCs_TaskManageService_HostAddress = http://localhost:5065
+
+GET {{WebApiCs_TaskManageService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
